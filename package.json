@@ -1,0 +1,9 @@
+{
+  "name": "@gutu-plugin/commerce-storefront-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/commerce-storefront-core/src/host-plugin/index.ts"
+  }
+}
